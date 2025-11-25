@@ -1,0 +1,14 @@
+D:\Desktop\TPA\Program2_Vetor\bin\Debug\net8.0\Program2_Vetor.exe
+D:\Desktop\TPA\Program2_Vetor\bin\Debug\net8.0\Program2_Vetor.deps.json
+D:\Desktop\TPA\Program2_Vetor\bin\Debug\net8.0\Program2_Vetor.runtimeconfig.json
+D:\Desktop\TPA\Program2_Vetor\bin\Debug\net8.0\Program2_Vetor.dll
+D:\Desktop\TPA\Program2_Vetor\bin\Debug\net8.0\Program2_Vetor.pdb
+D:\Desktop\TPA\Program2_Vetor\obj\Debug\net8.0\Program2_Vetor.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\TPA\Program2_Vetor\obj\Debug\net8.0\Program2_Vetor.AssemblyInfoInputs.cache
+D:\Desktop\TPA\Program2_Vetor\obj\Debug\net8.0\Program2_Vetor.AssemblyInfo.cs
+D:\Desktop\TPA\Program2_Vetor\obj\Debug\net8.0\Program2_Vetor.csproj.CoreCompileInputs.cache
+D:\Desktop\TPA\Program2_Vetor\obj\Debug\net8.0\Program2_Vetor.dll
+D:\Desktop\TPA\Program2_Vetor\obj\Debug\net8.0\refint\Program2_Vetor.dll
+D:\Desktop\TPA\Program2_Vetor\obj\Debug\net8.0\Program2_Vetor.pdb
+D:\Desktop\TPA\Program2_Vetor\obj\Debug\net8.0\Program2_Vetor.genruntimeconfig.cache
+D:\Desktop\TPA\Program2_Vetor\obj\Debug\net8.0\ref\Program2_Vetor.dll
